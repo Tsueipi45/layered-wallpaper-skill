@@ -1,0 +1,4 @@
+interface:
+  display_name: "分层动态壁纸"
+  short_description: "从插画分层和补图预演，到网格动画、接缝修复及离线循环验收"
+  default_prompt: "使用 $layered-wallpaper 读取当前工程，确认阶段并继续制作动态壁纸，先预演需要付费的补图。"
